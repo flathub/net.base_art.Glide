@@ -37,8 +37,8 @@ modules:
     buildsystem: meson
     sources:
       - type: archive
-        url: https://github.com/philn/glide/releases/download/0.6.9/glide-0.6.9.tar.xz
-        sha256: fd5a590ea96deab39bfd4aee364fe6fbadeb920d27a7040c817fcf563b184d98
+        url: https://github.com/philn/glide/releases/download/0.6.10/glide-0.6.10.tar.xz
+        sha256: 0994b93ad976f71dfad189f6c99f67555682e9ecd62fc24e0abbf7ffcd6d0d04
         x-checker-data:
           type: json
           url: https://api.github.com/repos/philn/glide/releases/latest
